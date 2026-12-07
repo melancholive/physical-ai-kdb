@@ -1,0 +1,79 @@
+# Robotics seed spec draft for 2212.06817. Team: team-sj3834.
+# Check pref_label / alt_labels / broader on each term, delete
+# entries you don't need, rename, then run:
+#   okf-seed kdb --spec kdb/spec-candidates/2212.06817.yaml
+
+domain: team-sj3834-robotics
+title: team-sj3834 robotics terms
+description: Robotics terms that 2212.06817 needs and the seed lacks.
+base_iri: https://kdb.aegean.ai/vla/team-sj3834/robotics/
+extends: [robotics]
+papers:
+  2212.06817: '2212.06817'
+terms:
+  - slug: mtlc
+    kind: benchmarks
+    pref_label: "mtlc"  # EDIT to a human-readable label
+    alt_labels: []
+    broader: [robotics/benchmarks/calvin]
+    scope:
+      - text: 'RT-1 achieves a success rate of 70% on realistic generalization scenarios across all levels combined in the Google kitch'
+        quote:
+          paper: 2212.06817
+          page: 11
+          text: "70"
+      - text: 'RT-1 achieves a success rate of 88% on realistic generalization scenario Level 1 (new counter-top layout and lighting co'
+        quote:
+          paper: 2212.06817
+          page: 11
+          text: "88"
+      - text: 'RT-1 achieves a success rate of 75% on realistic generalization scenario Level 2 (additionally generalization to unseen '
+        quote:
+          paper: 2212.06817
+          page: 11
+          text: "75"
+    # ... and 3 more examples in the ingest log
+
+  - slug: manipulation
+    kind: benchmarks
+    pref_label: "manipulation"  # EDIT to a human-readable label
+    alt_labels: []
+    broader: [robotics/benchmarks/calvin]
+    scope:
+      - text: 'In SayCan-style long-horizon tasks, SayCan w/ RT-1 (ours) achieved a planning success rate of 87% and an execution succe'
+        quote:
+          paper: 2212.06817
+          page: 29
+          text: "Table 11: SayCan style long horizon tasks in Kitchen1 and Kitchen2. (*Original SayCan eval uses a slightly different prompt so the planning success rate is lower.)"
+      - text: 'In SayCan-style long-horizon tasks, SayCan w/ RT-1 (ours) achieved an execution success rate of 67% in Kitchen2.'
+        quote:
+          paper: 2212.06817
+          page: 29
+          text: "67"
+      - text: 'Table 13 reports that RT-1 (ours) achieved 76% success on unseen tasks and 15 ms inference time.'
+        quote:
+          paper: 2212.06817
+          page: 30
+          text: "Table 13: Various model ablations of RT-1 across seen tasks, generalization to unseen tasks, and robustness to distractors and backgrounds."
+
+  - slug: manipulation
+    kind: benchmarks
+    pref_label: "manipulation"  # EDIT to a human-readable label
+    alt_labels: []
+    broader: [robotics/benchmarks/calvin]
+    scope:
+      - text: 'In SayCan-style long-horizon tasks, SayCan w/ RT-1 (ours) achieved a planning success rate of 87% and an execution succe'
+        quote:
+          paper: 2212.06817
+          page: 29
+          text: "Table 11: SayCan style long horizon tasks in Kitchen1 and Kitchen2. (*Original SayCan eval uses a slightly different prompt so the planning success rate is lower.)"
+      - text: 'In SayCan-style long-horizon tasks, SayCan w/ RT-1 (ours) achieved an execution success rate of 67% in Kitchen2.'
+        quote:
+          paper: 2212.06817
+          page: 29
+          text: "67"
+      - text: 'Table 13 reports that RT-1 (ours) achieved 76% success on unseen tasks and 15 ms inference time.'
+        quote:
+          paper: 2212.06817
+          page: 30
+          text: "Table 13: Various model ablations of RT-1 across seen tasks, generalization to unseen tasks, and robustness to distractors and backgrounds."
