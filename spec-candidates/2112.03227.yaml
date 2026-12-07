@@ -1,0 +1,24 @@
+# Robotics seed spec draft for 2112.03227. Team: team-sj3834.
+# Check pref_label / alt_labels / broader on each term, delete
+# entries you don't need, rename, then run:
+#   okf-seed kdb --spec kdb/spec-candidates/2112.03227.yaml
+
+domain: team-sj3834-robotics
+title: team-sj3834 robotics terms
+description: Robotics terms that 2112.03227 needs and the seed lacks.
+base_iri: https://kdb.aegean.ai/vla/team-sj3834/robotics/
+extends: [robotics]
+papers:
+  2112.03227: '2112.03227'
+terms:
+  - slug: mtlc
+    kind: benchmarks
+    pref_label: "mtlc"  # EDIT to a human-readable label
+    alt_labels: []
+    broader: [robotics/benchmarks/calvin]
+    scope:
+      - text: 'The baseline with images of the static camera achieves a success rate of 53.9% for the MTLC evaluation setting in CALVIN'
+        quote:
+          paper: 2112.03227
+          page: 6
+          text: "We observe that the baseline with images of the static camera achieves a success rate of 53.9% for the MTLC evaluation setting, when training and testing the 34 manipulation tasks on the same environment."
