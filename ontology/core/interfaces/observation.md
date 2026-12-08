@@ -10,7 +10,7 @@ close_match:
 - http://www.w3.org/ns/sosa/Observation
 generated:
   by: okf-seed/1
-  at: '2026-12-07T15:59:49Z'
+  at: '2026-12-08T04:39:07Z'
 ---
 
 The act of measuring or recording something at a time, with the result it produced.

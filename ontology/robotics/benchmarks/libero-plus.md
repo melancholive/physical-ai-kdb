@@ -9,7 +9,7 @@ broader:
 - /ontology/robotics/benchmarks/libero.md
 generated:
   by: okf-seed/1
-  at: '2026-12-07T16:00:05Z'
+  at: '2026-12-08T04:39:27Z'
 sources:
 - id: seed-libero-plus-1
   resource: /papers/2510.13626.pdf

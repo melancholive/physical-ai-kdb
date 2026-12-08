@@ -7,7 +7,7 @@ subclass_of: []
 implements: []
 generated:
   by: siyuejiang
-  at: '2026-12-07T15:59:49Z'
+  at: '2026-12-08T04:39:08Z'
 binding:
   table: papers
   key: iri

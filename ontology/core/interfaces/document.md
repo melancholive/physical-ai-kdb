@@ -12,7 +12,7 @@ properties:
 links: []
 generated:
   by: okf-seed/1
-  at: '2026-12-07T15:59:49Z'
+  at: '2026-12-08T04:39:07Z'
 ---
 
 A media artifact that people read, such as a manual or a paper.

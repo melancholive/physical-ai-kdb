@@ -10,7 +10,7 @@ broader:
 - /ontology/datasets/roles/fine-tuning.md
 generated:
   by: okf-seed/1
-  at: '2026-12-07T16:00:19Z'
+  at: '2026-12-08T04:39:43Z'
 sources:
 - id: seed-lora-fine-tuning-1
   resource: /papers/2502.19645.pdf

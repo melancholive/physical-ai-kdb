@@ -10,7 +10,7 @@ properties:
 links: []
 generated:
   by: okf-seed/1
-  at: '2026-12-07T15:59:49Z'
+  at: '2026-12-08T04:39:07Z'
 ---
 
 A rigid body in a kinematic chain. It has a name and a mass.

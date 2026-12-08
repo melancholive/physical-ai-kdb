@@ -9,7 +9,7 @@ close_match:
 - http://qudt.org/vocab/quantitykind/Angle
 generated:
   by: okf-seed/1
-  at: '2026-12-07T15:59:49Z'
+  at: '2026-12-08T04:39:07Z'
 ---
 
 A plane angle, in radians.

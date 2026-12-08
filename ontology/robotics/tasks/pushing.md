@@ -11,7 +11,7 @@ close_match:
 - http://www.ease-crc.org/ont/SOMA.owl#Pushing
 generated:
   by: okf-seed/1
-  at: '2026-12-07T16:00:05Z'
+  at: '2026-12-08T04:39:27Z'
 sources:
 - id: seed-pushing-1
   resource: /papers/2308.12952.pdf

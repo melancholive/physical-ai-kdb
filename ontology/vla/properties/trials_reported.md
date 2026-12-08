@@ -6,7 +6,7 @@ datatype: boolean
 required: false
 generated:
   by: okf-seed/1
-  at: '2026-12-07T15:59:49Z'
+  at: '2026-12-08T04:39:08Z'
 ---
 
 Whether the paper states the number of trials. False means it does not, and trials is empty.

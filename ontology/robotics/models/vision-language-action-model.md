@@ -9,7 +9,7 @@ alt_labels:
 iri: https://kdb.aegean.ai/robotics/models/vision-language-action-model
 generated:
   by: okf-seed/1
-  at: '2026-12-07T16:00:05Z'
+  at: '2026-12-08T04:39:27Z'
 sources:
 - id: seed-vision-language-action-model-1
   resource: /papers/2307.15818.pdf

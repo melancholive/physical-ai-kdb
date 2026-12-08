@@ -10,7 +10,7 @@ broader:
 - /ontology/datasets/collection/simulated.md
 generated:
   by: okf-seed/1
-  at: '2026-12-07T16:00:19Z'
+  at: '2026-12-08T04:39:43Z'
 sources:
 - id: seed-simulated-teleoperation-1
   resource: /papers/2112.03227.pdf

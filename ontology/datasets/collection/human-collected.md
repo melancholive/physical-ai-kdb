@@ -8,7 +8,7 @@ alt_labels:
 iri: https://kdb.aegean.ai/datasets/collection/human-collected
 generated:
   by: okf-seed/1
-  at: '2026-12-07T15:59:55Z'
+  at: '2026-12-08T04:39:17Z'
 sources:
 - id: seed-human-collected-1
   resource: /papers/2308.12952.pdf
