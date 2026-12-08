@@ -15,3 +15,4 @@
 * **SeedOntology** (siyuejiang): seeded the robotics ontology, 31 pages written
 * **SeedOntology** (siyuejiang): seeded the vla-datasets ontology, 8 pages written
 * **SeedOntology** (siyuejiang): seeded the team-sj3834-robotics ontology, 10 pages written
+* **SeedOntology** (siyuejiang): seeded the team-sj3834-robotics ontology, 3 pages written
